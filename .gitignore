@@ -20,7 +20,6 @@ venv/
 *.pickle
 *.joblib
 *.h5
-*.pt
 *.pth
 *.cbm
 
@@ -36,3 +35,7 @@ kaggle.json
 Thumbs.db
 desktop.ini
 ~$*
+
+# Cho phép push .npy và .pt
+!*.npy
+!*.pt
