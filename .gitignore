@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Dữ liệu lớn: chỉ giữ cấu trúc thư mục
+/data/raw/*
+!/data/raw/.gitkeep
+/data/external/*
+!/data/external/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# File dự đoán và mô hình sinh ra khi chạy
+/submissions/*
+!/submissions/.gitkeep
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.pt
+*.pth
+*.cbm
+
+# Thông tin đăng nhập
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+
+# File tạm của hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
