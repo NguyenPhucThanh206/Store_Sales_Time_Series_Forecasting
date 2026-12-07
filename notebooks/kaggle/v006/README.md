@@ -24,7 +24,7 @@
 
 ## Cách chạy lại
 
-- Nguồn dữ liệu / Kaggle Input: Dữ liệu cuộc thi `store-sales-time-series-forecasting`, gồm cả `oil.csv` và `transactions.csv`, cùng `pure_neural_v10_reference_cache.npz` trong `all_pure_neural_caches_V3_to_V10.zip`. Đặt trong `data/raw/` và `data/external/` khi dùng [notebook thực nghiệm tiếng Việt](../../experiments/neural/multiscale_temporal.ipynb).
+- Nguồn dữ liệu / Kaggle Input: Dữ liệu cuộc thi `store-sales-time-series-forecasting`, gồm cả `oil.csv` và `transactions.csv`, cùng [cache tham chiếu](../../../data/external/pure_neural_v10_reference_cache.npz). Khi dùng [notebook thực nghiệm tiếng Việt](../../experiments/neural/multiscale_temporal.ipynb), đặt CSV cuộc thi trong `data/raw/`. Trên Kaggle, thêm dữ liệu cuộc thi và file NPZ làm Input.
 - Thư viện và phiên bản cần thiết: Python 3.11 theo metadata notebook gốc, NumPy, pandas và PyTorch. Phiên bản thư viện cụ thể chưa có trong gói lưu.
 - Thiết bị chạy (CPU / GPU): Notebook chọn thiết bị tự động và hỗ trợ CPU hoặc CUDA. Lượt `SMOKE` của bản thực nghiệm đã chạy trên CPU với cache gốc.
 - Random seed: 411 khi sàng lọc, 411 và 892 ở các lượt huấn luyện chính.
