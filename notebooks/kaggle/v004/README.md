@@ -24,7 +24,7 @@
 
 ## Cách chạy lại
 
-- Nguồn dữ liệu / Kaggle Input: Dữ liệu cuộc thi `store-sales-time-series-forecasting` và `pure_neural_v4_cache.npz` trong `all_pure_neural_caches_V3_to_V10.zip`. Đặt trong `data/raw/` và `data/external/` khi dùng [notebook thực nghiệm tiếng Việt](../../experiments/neural/seasonal_hurdle.ipynb).
+- Nguồn dữ liệu / Kaggle Input: Dữ liệu cuộc thi `store-sales-time-series-forecasting` và [cache tham chiếu](../../../data/external/pure_neural_v4_cache.npz). Khi dùng [notebook thực nghiệm tiếng Việt](../../experiments/neural/seasonal_hurdle.ipynb), đặt CSV cuộc thi trong `data/raw/`. Trên Kaggle, thêm dữ liệu cuộc thi và file NPZ làm Input.
 - Thư viện và phiên bản cần thiết: Python, NumPy, pandas, PyTorch và SciPy cho notebook gốc. Phiên bản cụ thể chưa có trong gói lưu.
 - Thiết bị chạy (CPU / GPU): CPU, hai luồng theo cấu hình notebook.
 - Random seed: 411 cho mạng cùng kỳ và 892 cho mạng gần đây.

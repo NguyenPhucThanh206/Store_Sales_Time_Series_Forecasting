@@ -50,6 +50,8 @@ Nguyễn Mạnh Kiên phụ trách các mốc Neural. Ba notebook Neural trong `
 
 Mỗi mốc có ghi chú về dữ liệu, cache tham chiếu, điểm kiểm định và cặp dự báo test/OOF. Xem tất cả điểm trong [nhật ký thực nghiệm](reports/experiments.csv).
 
-Đặt CSV nộp Kaggle trong `submissions/` và cache tham chiếu trong `data/external/`. Git bỏ qua nội dung của hai thư mục này theo `.gitignore`. Lưu notebook và ghi chú phiên bản vào Git theo quy trình thủ công.
+Để chạy trên máy, đặt các CSV của cuộc thi trong `data/raw/` và mở notebook thực nghiệm trong bảng. Notebook tự tìm ba cache tham chiếu Neural được lưu trong [data/external/](data/external/). Khi chạy notebook lưu trữ trên Kaggle, thêm file NPZ tương ứng làm Input.
+
+Đặt CSV nộp Kaggle trong `submissions/`. Git bỏ qua các CSV nộp bài và các file bổ sung khác trong `data/external/`. Lưu notebook và ghi chú phiên bản vào Git theo quy trình thủ công.
 
 Xem chi tiết tại [quy trình làm việc](docs/workflow.md).
