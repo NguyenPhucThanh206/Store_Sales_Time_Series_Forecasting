@@ -9,13 +9,15 @@ Store_Sales_Time_Series_Forecasting/
 ├── notebooks/
 │   ├── eda/                     # Notebook khám phá và trực quan hóa dữ liệu
 │   ├── experiments/             # Notebook đang thử nghiệm
-│   └── kaggle/
-│       └── v001/                # Bản đầu tiên xuất từ Kaggle
+│   │   └── neural/              # Notebook Neural đã biên tập để chạy và dùng lại
+│   └── kaggle/                  # Các mốc lưu theo thư mục vNNN
 ├── data/
 │   ├── raw/                     # Dữ liệu gốc tải từ Kaggle
 │   ├── external/                # Dữ liệu bổ sung
 │   └── processed/               # Dữ liệu sau xử lý
-├── src/                         # Hàm Python dùng chung khi cần
+├── src/                         # Mã Python dùng chung theo nhánh mô hình
+│   ├── neural/                  # Mã huấn luyện và xuất dự báo Neural
+│   └── tide/                    # Mã huấn luyện và xuất dự báo TiDE
 ├── submissions/                 # File dự đoán để nộp Kaggle
 ├── reports/
 │   ├── figures/                # Biểu đồ cần chia sẻ trong báo cáo
@@ -34,8 +36,20 @@ Store_Sales_Time_Series_Forecasting/
 4. Sao chép `templates/kaggle_version.md` thành `README.md` trong thư mục phiên bản đó và điền thông tin.
 5. Cập nhật `reports/experiments.csv`, commit và push lên Git.
 
-`notebooks/kaggle/v001/` là thư mục chờ bản xuất đầu tiên. Repo chưa có notebook hoặc kết quả thực tế từ Kaggle. Tạo tiếp `v002/`, `v003/` khi có bản mới; không ghi đè bản đã lưu. `vNNN` là số thứ tự lưu của nhóm; ghi số phiên bản Kaggle thực tế trong README để đối chiếu.
+Thư mục `vNNN` dùng số thứ tự lưu của nhóm. Ghi số phiên bản Kaggle thực tế trong README của mốc khi có thông tin. Lưu lần chạy mới trong thư mục tiếp theo để có thể đối chiếu với các mốc cũ.
 
-Dữ liệu, mô hình và file submission được `.gitignore` loại khỏi Git. Notebook và ghi chú phiên bản vẫn được theo dõi. Đây là quy trình lưu thủ công; chưa có đồng bộ tự động với Kaggle.
+## Notebook Neural
+
+Nguyễn Mạnh Kiên phụ trách các mốc Neural. Ba notebook Neural trong `notebooks/kaggle/` đã được Việt hóa phần diễn giải và chú thích mã. Bản gốc dùng để đối chiếu nằm trong `store_sales_catalog.zip`.
+
+| Mốc lưu | Notebook thực nghiệm | Dự báo đã đối chiếu điểm public |
+| --- | --- | --- |
+| [v004 — Hurdle theo mùa](notebooks/kaggle/v004/README.md) | [seasonal_hurdle.ipynb](notebooks/experiments/neural/seasonal_hurdle.ipynb) | Blend20 (0.36897) |
+| [v005 — Hurdle nhóm hàng bán thưa](notebooks/kaggle/v005/README.md) | [sparse_hurdle.ipynb](notebooks/experiments/neural/sparse_hurdle.ipynb) | DualResidual (0.36842), Blend35 (0.36826) |
+| [v006 — Mạng thời gian đa thang](notebooks/kaggle/v006/README.md) | [multiscale_temporal.ipynb](notebooks/experiments/neural/multiscale_temporal.ipynb) | FrozenFamily (0.36765) |
+
+Mỗi mốc có ghi chú về dữ liệu, cache tham chiếu, điểm kiểm định và cặp dự báo test/OOF. Xem tất cả điểm trong [nhật ký thực nghiệm](reports/experiments.csv).
+
+Đặt CSV nộp Kaggle trong `submissions/` và cache tham chiếu trong `data/external/`. Git bỏ qua nội dung của hai thư mục này theo `.gitignore`. Lưu notebook và ghi chú phiên bản vào Git theo quy trình thủ công.
 
 Xem chi tiết tại [quy trình làm việc](docs/workflow.md).
