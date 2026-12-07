@@ -1,3 +1,5 @@
 repo_version,date,author,notebook_path,kaggle_url,kaggle_version,model,validation_period,validation_metric,validation_score,kaggle_public_score,notes
-
-v002,2026-12-06,tide,src/tide/tide_pro.py,,,Pure TiDE-Pro (weekday_base + yearly blend),2017-06-14 to 2017-08-15 (4 folds),RMSLE,0.38662,0.37610,Pure TiDE: 0.675*weekday_base(4-seed) + 0.325*yearly(3-seed); val_pred_tide.npy=(27664,) test_pred_tide.npy=(28512,)
+v001,2026-12-03,Doãn Duy Lợi,notebooks/kaggle/v001/tide_v1_baseline.ipynb,,v001,Pure TiDE Baseline (L=112),2017-06-14 to 2017-08-15 (4 folds),RMSLE,0.39831,0.37837,TiDE base: level 28d + cal/payday/hol/promo + zero_rule(365); yeu o cuoi thang 7-8 (SCHOOL AND OFFICE SUPPLIES)
+v002,2026-12-03,Doãn Duy Lợi,notebooks/kaggle/v002/tide_v2_yearly.ipynb,,v002,Pure TiDE + Yearly Lags (364/365/728),2017-06-14 to 2017-08-15 (4 folds),RMSLE,0.38915,0.37775,Them lag cung ky nam truoc giam manh jul26_aug10 (0.4215->0.3969) va jul31_aug15 (0.4126->0.4018)
+v003a,2026-12-06,Doãn Duy Lợi,notebooks/kaggle/v003/tide_v3_weekday_pro.ipynb,,v003,Pure TiDE-Pro (Weekday-Aligned Residual Baseline),2017-06-14 to 2017-08-15 (4 folds),RMSLE,0.38723,0.37671,Tru rieng dow_offset[0..6] (shrinkage prior=4) + 12 extra_past; jul31_aug15 giam manh xuong 0.38971
+v003b,2026-12-06,Doãn Duy Lợi,notebooks/kaggle/v003/tide_v3_weekday_pro.ipynb,,v003,Pure TiDE-Pro Blend (0.675 weekday + 0.325 yearly),2017-06-14 to 2017-08-15 (4 folds),RMSLE,0.38662,0.37610,100% thuan TiDE; xuat chuan predictions/val/val_pred_tide.npy (27664,) va predictions/test/test_pred_tide.npy (28512,)
