@@ -38,6 +38,17 @@ Store_Sales_Time_Series_Forecasting/
 
 Thư mục `vNNN` dùng số thứ tự lưu của nhóm. Ghi số phiên bản Kaggle thực tế trong README của mốc khi có thông tin. Lưu lần chạy mới trong thư mục tiếp theo để có thể đối chiếu với các mốc cũ.
 
+## Notebook LightGBM + XGBoost
+
+Hai lần thử được lưu theo thời gian chạy trong metadata, giữ nguyên nội dung và output:
+
+| Mốc lưu | Notebook gốc | Thay đổi | RMSLE kiểm tra nhanh |
+| --- | --- | --- | --- |
+| [v007](notebooks/kaggle/v007/README.md) | `lgbm-xgboost (1).ipynb` | Bản cơ sở, chạy ngày 2026-12-03 | 0.18984 |
+| [v008](notebooks/kaggle/v008/README.md) | `lgbm-xgboost.ipynb` | Thêm ngày lễ địa phương / vùng, chạy ngày 2026-12-05 | 0.18804 |
+
+Các điểm trên chỉ là validation LightGBM lag 7 cho nhóm hàng GROCERY I trong output đã lưu; chưa có điểm Kaggle public leaderboard. Xem ghi chú từng mốc và [nhật ký thực nghiệm](reports/experiments.csv).
+
 ## Notebook Neural
 
 Nguyễn Mạnh Kiên phụ trách các mốc Neural. Ba notebook Neural trong `notebooks/kaggle/` đã được Việt hóa phần diễn giải và chú thích mã. Bản gốc dùng để đối chiếu nằm trong `store_sales_catalog.zip`.
