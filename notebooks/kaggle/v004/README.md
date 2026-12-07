@@ -2,10 +2,10 @@
 
 - Người thực hiện: Nguyễn Mạnh Kiên
 - Ngày lưu (YYYY-MM-DD): 2026-12-07
-- URL notebook Kaggle: Chưa có trong gói lưu.
-- Số phiên bản Kaggle: Chưa xác minh. Tên thí nghiệm trong gói gốc là V4.
+- URL notebook Kaggle: Chưa được cung cấp.
+- Số phiên bản Kaggle: Chưa xác minh. Tên thí nghiệm là V4.
 - Tên file notebook trong thư mục này: [seasonal_hurdle_kaggle.ipynb](seasonal_hurdle_kaggle.ipynb)
-- URL Kaggle Output / kết quả submission (nếu có): `blend20_submission.csv` trong thư mục `05_V4_ket_qua/` của gói `store_sales_catalog.zip`. Bản cục bộ nằm trong `submissions/neural/kaggle/v004/`.
+- URL Kaggle Output / kết quả submission (nếu có): Chưa được cung cấp. File submission: `blend20_submission.csv`.
 
 ## Thay đổi chính
 
@@ -19,16 +19,16 @@
 - Cách chia tập train / validation và khoảng ngày: Ba cửa sổ 16 ngày bắt đầu ngày 05/06, 03/07 và 31/07/2017. Mỗi fold chỉ huấn luyện với dữ liệu trước cửa sổ dự báo.
 - Metric validation (ví dụ RMSLE): RMSLE gộp các dòng OOF.
 - Điểm validation: Blend20 đạt **0.37432339** trên ba fold và **0.38174864** ở fold cuối. Mốc Joint10 đạt 0.37438720 trên ba fold.
-- Điểm Kaggle public leaderboard (nếu đã nộp): **0.36897** theo `scores.csv` trong gói lưu.
+- Điểm Kaggle public leaderboard (nếu đã nộp): **0.36897**.
 - Tên file submission (nếu có): `blend20_submission.csv`. Cột OOF tương ứng là `blend20` trong `neural_oof_predictions.csv`.
 
 ## Cách chạy lại
 
 - Nguồn dữ liệu / Kaggle Input: Dữ liệu cuộc thi `store-sales-time-series-forecasting` và [cache tham chiếu](../../../data/external/pure_neural_v4_cache.npz). Khi dùng [notebook thực nghiệm tiếng Việt](../../experiments/neural/seasonal_hurdle.ipynb), đặt CSV cuộc thi trong `data/raw/`. Trên Kaggle, thêm dữ liệu cuộc thi và file NPZ làm Input.
-- Thư viện và phiên bản cần thiết: Python, NumPy, pandas, PyTorch và SciPy cho notebook gốc. Phiên bản cụ thể chưa có trong gói lưu.
+- Thư viện và phiên bản cần thiết: Python, NumPy, pandas, PyTorch và SciPy cho notebook gốc. Phiên bản cụ thể chưa được ghi nhận.
 - Thiết bị chạy (CPU / GPU): CPU, hai luồng theo cấu hình notebook.
 - Random seed: 411 cho mạng cùng kỳ và 892 cho mạng gần đây.
-- Thời gian chạy: Gói lưu chưa ghi thời gian chạy `FULL`. Notebook thực nghiệm đã chạy `SMOKE` với cache gốc.
+- Thời gian chạy: Chưa ghi nhận thời gian chạy `FULL`. Notebook thực nghiệm đã chạy `SMOKE` với cache gốc.
 
 ## Nhận xét và hướng thử tiếp
 

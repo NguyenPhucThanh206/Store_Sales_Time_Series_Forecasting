@@ -17,7 +17,7 @@
 - Kiểm tra nhanh với LightGBM, lag 7, chỉ nhóm hàng GROCERY I, dữ liệu huấn luyện từ 2015-01-01.
 - Validation: 16 ngày cuối tập train, 2017-07-31 đến 2017-08-15.
 - RMSLE trong output đã lưu: **0.18804**. Đây là kết quả kiểm tra nhanh, chưa phải điểm của ensemble đầy đủ trên tất cả nhóm hàng.
-- Điểm Kaggle public leaderboard: chưa được cung cấp.
+- Điểm Kaggle public leaderboard: **0.37915**, do Nguyễn Phúc Thành cung cấp.
 - File được sinh khi chạy: `lgbm_pred.csv`, `xgb_pred.csv`, `submission.csv`.
 
 ## Cách chạy lại

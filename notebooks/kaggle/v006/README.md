@@ -2,10 +2,10 @@
 
 - Người thực hiện: Nguyễn Mạnh Kiên
 - Ngày lưu (YYYY-MM-DD): 2026-12-07
-- URL notebook Kaggle: Chưa có trong gói lưu.
-- Số phiên bản Kaggle: Chưa xác minh. Tên thí nghiệm trong gói gốc là V10.
+- URL notebook Kaggle: Chưa được cung cấp.
+- Số phiên bản Kaggle: Chưa xác minh. Tên thí nghiệm là V10.
 - Tên file notebook trong thư mục này: [multiscale_temporal_kaggle.ipynb](multiscale_temporal_kaggle.ipynb)
-- URL Kaggle Output / kết quả submission (nếu có): `pure_neural_best_036765_submission.csv` trong thư mục `08_neural_V10_best_036765/` của gói `store_sales_catalog.zip`. Bản cục bộ nằm trong `submissions/neural/kaggle/v006/`.
+- URL Kaggle Output / kết quả submission (nếu có): Chưa được cung cấp. File submission: `pure_neural_best_036765_submission.csv`.
 
 ## Thay đổi chính
 
@@ -19,13 +19,13 @@
 - Cách chia tập train / validation và khoảng ngày: Hai cửa sổ 16 ngày bắt đầu ngày 05/06 và 03/07/2017 dùng để chọn cấu hình. Cửa sổ 31/07–15/08/2017 dùng để kiểm tra sau khi chốt trọng số.
 - Metric validation (ví dụ RMSLE): RMSLE gộp các dòng OOF.
 - Điểm validation: FrozenFamily đạt **0.37517306** gộp và **0.38601652** ở kỳ cuối. Dự báo tham chiếu đạt 0.37485334 gộp và 0.38346875 ở kỳ cuối.
-- Điểm Kaggle public leaderboard (nếu đã nộp): **0.36765** cho FrozenFamily theo `scores.csv` trong gói lưu.
-- Tên file submission (nếu có): `frozen_family_submission.csv` trong lần chạy gốc, lưu trong gói dưới tên `pure_neural_best_036765_submission.csv`, đi cùng `pure_neural_best_036765_oof.csv`. Khi xuất lại, cột OOF tương ứng là `frozen_family_sales`.
+- Điểm Kaggle public leaderboard (nếu đã nộp): **0.36765** cho FrozenFamily.
+- Tên file submission (nếu có): `frozen_family_submission.csv` trong lần chạy gốc, tên file đã nộp là `pure_neural_best_036765_submission.csv`, đi cùng `pure_neural_best_036765_oof.csv`. Khi xuất lại, cột OOF tương ứng là `frozen_family_sales`.
 
 ## Cách chạy lại
 
 - Nguồn dữ liệu / Kaggle Input: Dữ liệu cuộc thi `store-sales-time-series-forecasting`, gồm cả `oil.csv` và `transactions.csv`, cùng [cache tham chiếu](../../../data/external/pure_neural_v10_reference_cache.npz). Khi dùng [notebook thực nghiệm tiếng Việt](../../experiments/neural/multiscale_temporal.ipynb), đặt CSV cuộc thi trong `data/raw/`. Trên Kaggle, thêm dữ liệu cuộc thi và file NPZ làm Input.
-- Thư viện và phiên bản cần thiết: Python 3.11 theo metadata notebook gốc, NumPy, pandas và PyTorch. Phiên bản thư viện cụ thể chưa có trong gói lưu.
+- Thư viện và phiên bản cần thiết: Python 3.11 theo metadata notebook gốc, NumPy, pandas và PyTorch. Phiên bản thư viện cụ thể chưa được ghi nhận.
 - Thiết bị chạy (CPU / GPU): Notebook chọn thiết bị tự động và hỗ trợ CPU hoặc CUDA. Lượt `SMOKE` của bản thực nghiệm đã chạy trên CPU với cache gốc.
 - Random seed: 411 khi sàng lọc, 411 và 892 ở các lượt huấn luyện chính.
 - Thời gian chạy: Nhật ký gốc ghi khoảng 9,33 giờ, 454.204 bước. Để dùng ngân sách giống nhật ký, đặt `BUDGET_HOURS = 9.5` khi chạy `FULL`. File CSV đã nộp vẫn cần được đối chiếu sau lượt chạy đầy đủ.
