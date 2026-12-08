@@ -16,6 +16,7 @@ venv/
 # File dự đoán và mô hình sinh ra khi chạy
 /submissions/*
 !/submissions/.gitkeep
+!/submissions/v008_submission.csv
 *.pkl
 *.pickle
 *.joblib

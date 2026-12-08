@@ -18,7 +18,7 @@
 - Validation: 16 ngày cuối tập train, 2017-07-31 đến 2017-08-15.
 - RMSLE trong output đã lưu: **0.18804**. Đây là kết quả kiểm tra nhanh, chưa phải điểm của ensemble đầy đủ trên tất cả nhóm hàng.
 - Điểm Kaggle public leaderboard: **0.37915**, do Nguyễn Phúc Thành cung cấp.
-- File được sinh khi chạy: `lgbm_pred.csv`, `xgb_pred.csv`, `submission.csv`.
+- File được sinh khi chạy: `lgbm_pred.csv`, `xgb_pred.csv`, `submission.csv`. Submission đã lưu trong repo: [`v008_submission.csv`](../../../submissions/v008_submission.csv), gồm 28.512 dòng và hai cột `id,sales`.
 
 ## Cách chạy lại
 
