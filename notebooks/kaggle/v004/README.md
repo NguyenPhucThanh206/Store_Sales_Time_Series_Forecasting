@@ -2,10 +2,10 @@
 
 - Người thực hiện: Nguyễn Mạnh Kiên
 - Ngày lưu (YYYY-MM-DD): 2026-12-07
-- URL notebook Kaggle: Chưa được cung cấp.
-- Số phiên bản Kaggle: Chưa xác minh. Tên thí nghiệm là V4.
+- URL notebook Kaggle: [Store Sales — V4 Pure Neural: Seasonal Hurdle](https://www.kaggle.com/code/kiennguyen1403/store-sales-v4-pure-neural-seasonal-hurdle) (riêng tư).
+- Số phiên bản Kaggle: **Version 1**.
 - Tên file notebook trong thư mục này: [seasonal_hurdle_kaggle.ipynb](seasonal_hurdle_kaggle.ipynb)
-- URL Kaggle Output / kết quả submission (nếu có): Chưa được cung cấp. File submission: `blend20_submission.csv`.
+- URL Kaggle Output / kết quả submission (nếu có): `blend20_submission.csv` đạt **0.36897** public RMSLE theo ảnh kết quả nộp Kaggle. [Output trên Kaggle](https://www.kaggle.com/code/kiennguyen1403/store-sales-v4-pure-neural-seasonal-hurdle/output).
 
 ## Thay đổi chính
 
@@ -25,10 +25,10 @@
 ## Cách chạy lại
 
 - Nguồn dữ liệu / Kaggle Input: Dữ liệu cuộc thi `store-sales-time-series-forecasting` và [cache tham chiếu](../../../data/external/pure_neural_v4_cache.npz). Khi dùng [notebook thực nghiệm tiếng Việt](../../experiments/neural/seasonal_hurdle.ipynb), đặt CSV cuộc thi trong `data/raw/`. Trên Kaggle, thêm dữ liệu cuộc thi và file NPZ làm Input.
-- Thư viện và phiên bản cần thiết: Python, NumPy, pandas, PyTorch và SciPy cho notebook gốc. Phiên bản cụ thể chưa được ghi nhận.
+- Thư viện và phiên bản cần thiết: Python 3, NumPy, pandas, PyTorch và SciPy cho notebook Kaggle.
 - Thiết bị chạy (CPU / GPU): CPU, hai luồng theo cấu hình notebook.
 - Random seed: 411 cho mạng cùng kỳ và 892 cho mạng gần đây.
-- Thời gian chạy: Chưa ghi nhận thời gian chạy `FULL`. Notebook thực nghiệm đã chạy `SMOKE` với cache gốc.
+- Thời gian chạy: **10 phút 57 giây** cho lần chạy `FULL` trên Kaggle ở Version 1. Notebook thực nghiệm đã chạy `SMOKE` với cache gốc.
 
 ## Nhận xét và hướng thử tiếp
 
