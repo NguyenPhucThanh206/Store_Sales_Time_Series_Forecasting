@@ -2,15 +2,15 @@
 
 - Người thực hiện: Nguyễn Mạnh Kiên
 - Ngày lưu (YYYY-MM-DD): 2026-12-07
-- URL notebook Kaggle: Chưa được cung cấp.
-- Số phiên bản Kaggle: Chưa xác minh. Tên thí nghiệm là V5.
+- URL notebook Kaggle: [Store Sales V5PN — Sparse-demand Hurdle + Direct Head](https://www.kaggle.com/code/kiennguyen1403/store-sales-v5pn-sparse-demand-hurdle-direct-he) (riêng tư).
+- Số phiên bản Kaggle: **Version 2**, chạy bằng **Save & Run All** ngày 04/12/2026.
 - Tên file notebook trong thư mục này: [sparse_hurdle_kaggle.ipynb](sparse_hurdle_kaggle.ipynb)
-- URL Kaggle Output / kết quả submission (nếu có): Chưa được cung cấp. File submission: `dual_residual_submission.csv` và `blend35_submission.csv`.
+- URL Kaggle Output / kết quả submission (nếu có): `dual_residual_submission.csv` đạt **0.36842** và `blend35_submission.csv` đạt **0.36826** public RMSLE. [Output của Version 2](https://www.kaggle.com/code/kiennguyen1403/store-sales-v5pn-sparse-demand-hurdle-direct-he/output?scriptVersionId=377961992).
 
 ## Thay đổi chính
 
 - Mô hình: Hai mạng Hurdle Balanced và Sparse kết hợp dự báo trực tiếp với xác suất có bán và mức bán khi phát sinh giao dịch.
-- Đặc trưng / tiền xử lý: Mạng Sparse lấy thêm mẫu từ các chuỗi có nhiều ngày bán bằng 0. Dùng tỷ lệ có bán theo cùng thứ, mức bán dương gần đây và thông tin cùng kỳ năm trước.
+- Đặc trưng / tiền xử lý: Mạng Sparse tăng trọng số huấn luyện cho các nhóm hàng có nhiều ngày bán bằng 0 hoặc có doanh số biến động mạnh. Dùng tỷ lệ có bán theo cùng thứ, mức bán dương gần đây và thông tin cùng kỳ năm trước.
 - Tham số đáng chú ý: 4.800 bước trên 90.000 mẫu và batch 96 cho mỗi mạng. DualResidual trộn 80% Blend20, 10% dự báo hiệu chỉnh đã lưu và 10% trung bình Balanced/Sparse. Blend35 trộn 65% Blend20 và 35% trung bình Balanced/Sparse. Hai công thức dùng thang `log1p`.
 - Khác biệt so với phiên bản trước: Thay cặp mạng cùng kỳ/gần đây bằng cặp Balanced/Sparse và giữ [Blend20 của mốc trước](../v004/README.md) làm tham chiếu.
 
@@ -25,10 +25,10 @@
 ## Cách chạy lại
 
 - Nguồn dữ liệu / Kaggle Input: Dữ liệu cuộc thi `store-sales-time-series-forecasting` và [cache tham chiếu](../../../data/external/pure_neural_v5_cache.npz). Khi dùng [notebook thực nghiệm tiếng Việt](../../experiments/neural/sparse_hurdle.ipynb), đặt CSV cuộc thi trong `data/raw/`. Trên Kaggle, thêm dữ liệu cuộc thi và file NPZ làm Input.
-- Thư viện và phiên bản cần thiết: Python, NumPy, pandas, PyTorch và SciPy cho notebook gốc. Phiên bản cụ thể chưa được ghi nhận.
+- Thư viện và phiên bản cần thiết: Python 3, NumPy, pandas, PyTorch và SciPy cho notebook Kaggle.
 - Thiết bị chạy (CPU / GPU): CPU, hai luồng theo cấu hình notebook.
 - Random seed: 1411 cho Balanced và 1892 cho Sparse.
-- Thời gian chạy: Chưa ghi nhận thời gian chạy `FULL`. Notebook thực nghiệm đã chạy `SMOKE` với cache gốc.
+- Thời gian chạy: **21 phút 13 giây** cho lần chạy `FULL` trên Kaggle ở Version 2. Notebook thực nghiệm đã chạy `SMOKE` với cache gốc.
 
 ## Nhận xét và hướng thử tiếp
 
